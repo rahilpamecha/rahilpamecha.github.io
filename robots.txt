@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rahilpamecha.com/sitemap.xml
+Sitemap: https://rahilpamecha.github.io/sitemap.xml
